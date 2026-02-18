@@ -22,24 +22,25 @@ contract TestFeeOnTransferToken is ERC20 {
         feeExempt[_address] = _exempt;
     }
 
-    function transfer(address to, uint256 amount) public override returns (bool) {
+      function transfer(address to, uint256 amount)
+        public
+        override
+        returns (bool)
+    {
         address owner = _msgSender();
-        if (!feeExempt[owner] && !feeExempt[to] && transferFee > 0 && feeRecipient != address(0)) {
-            uint256 fee = (amount * transferFee) / 10000;
-            uint256 actualAmount = amount - fee;
-            _transfer(owner, to, actualAmount);
-            if (fee > 0) {
-                _transfer(owner, feeRecipient, fee);
-            }
-            return true;
+
+        if (_shouldApplyFee(owner, to)) {
+            _transferWithFee(owner, to, amount);
         } else {
-            return super.transfer(to, amount);
+            _transfer(owner, to, amount);
         }
+
+        return true;
     }
 
     function transferFrom(address from, address to, uint256 amount) public override returns (bool) {
         address spender = _msgSender();
-        _spendAllowance(from, spender, amount);
+        _spendAllowance(from, spender, actualAmount);
         
         if (!feeExempt[from] && !feeExempt[to] && transferFee > 0 && feeRecipient != address(0)) {
             uint256 fee = (amount * transferFee) / 10000;

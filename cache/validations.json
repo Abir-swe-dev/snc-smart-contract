@@ -2,682 +2,6 @@
   "version": "3.4",
   "log": [
     {
-      "@openzeppelin/contracts/access/Ownable.sol:Ownable": {
-        "src": "@openzeppelin\\contracts\\access\\Ownable.sol:20",
-        "inherit": [
-          "@openzeppelin/contracts/utils/Context.sol:Context"
-        ],
-        "libraries": [],
-        "methods": [
-          "owner()",
-          "renounceOwnership()",
-          "transferOwnership(address)"
-        ],
-        "linkReferences": [],
-        "errors": [
-          {
-            "kind": "constructor",
-            "contract": "Ownable",
-            "src": "@openzeppelin\\contracts\\access\\Ownable.sol:38"
-          }
-        ],
-        "layout": {
-          "storage": [
-            {
-              "label": "_owner",
-              "offset": 0,
-              "slot": "0",
-              "type": "t_address",
-              "contract": "Ownable",
-              "src": "@openzeppelin\\contracts\\access\\Ownable.sol:21"
-            }
-          ],
-          "types": {
-            "t_address": {
-              "label": "address",
-              "numberOfBytes": "20"
-            }
-          },
-          "layoutVersion": "1.2",
-          "flat": true,
-          "namespaces": {}
-        },
-        "solcVersion": "0.8.30"
-      },
-      "@openzeppelin/contracts/interfaces/IERC1363.sol:IERC1363": {
-        "src": "@openzeppelin\\contracts\\interfaces\\IERC1363.sol:16",
-        "inherit": [
-          "@openzeppelin/contracts/utils/introspection/IERC165.sol:IERC165",
-          "@openzeppelin/contracts/token/ERC20/IERC20.sol:IERC20"
-        ],
-        "libraries": [],
-        "methods": [
-          "transferAndCall(address,uint256)",
-          "transferAndCall(address,uint256,bytes)",
-          "transferFromAndCall(address,address,uint256)",
-          "transferFromAndCall(address,address,uint256,bytes)",
-          "approveAndCall(address,uint256)",
-          "approveAndCall(address,uint256,bytes)"
-        ],
-        "linkReferences": [],
-        "errors": [],
-        "layout": {
-          "storage": [],
-          "types": {},
-          "layoutVersion": "1.2",
-          "flat": false,
-          "namespaces": {}
-        },
-        "solcVersion": "0.8.30"
-      },
-      "@openzeppelin/contracts/token/ERC20/IERC20.sol:IERC20": {
-        "src": "@openzeppelin\\contracts\\token\\ERC20\\IERC20.sol:9",
-        "inherit": [],
-        "libraries": [],
-        "methods": [
-          "totalSupply()",
-          "balanceOf(address)",
-          "transfer(address,uint256)",
-          "allowance(address,address)",
-          "approve(address,uint256)",
-          "transferFrom(address,address,uint256)"
-        ],
-        "linkReferences": [],
-        "errors": [],
-        "layout": {
-          "storage": [],
-          "types": {},
-          "layoutVersion": "1.2",
-          "flat": false,
-          "namespaces": {}
-        },
-        "solcVersion": "0.8.30"
-      },
-      "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol:IERC20Metadata": {
-        "src": "@openzeppelin\\contracts\\token\\ERC20\\extensions\\IERC20Metadata.sol:11",
-        "inherit": [
-          "@openzeppelin/contracts/token/ERC20/IERC20.sol:IERC20"
-        ],
-        "libraries": [],
-        "methods": [
-          "name()",
-          "symbol()",
-          "decimals()"
-        ],
-        "linkReferences": [],
-        "errors": [],
-        "layout": {
-          "storage": [],
-          "types": {},
-          "layoutVersion": "1.2",
-          "flat": false,
-          "namespaces": {}
-        },
-        "solcVersion": "0.8.30"
-      },
-      "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol:SafeERC20": {
-        "src": "@openzeppelin\\contracts\\token\\ERC20\\utils\\SafeERC20.sol:18",
-        "version": {
-          "withMetadata": "009d2e3debb607b0e84fe3ad4d2e00936837788bad4775d5ed95bd261a2638fb",
-          "withoutMetadata": "e2a89a66865458f0d9fedd4bc7faf0ee62e4c341d176ab79d29bd77a1bdfc32a",
-          "linkedWithoutMetadata": "e2a89a66865458f0d9fedd4bc7faf0ee62e4c341d176ab79d29bd77a1bdfc32a"
-        },
-        "inherit": [],
-        "libraries": [],
-        "methods": [],
-        "linkReferences": [],
-        "errors": [],
-        "layout": {
-          "storage": [],
-          "types": {},
-          "layoutVersion": "1.2",
-          "flat": false,
-          "namespaces": {}
-        },
-        "solcVersion": "0.8.30"
-      },
-      "@openzeppelin/contracts/utils/Context.sol:Context": {
-        "src": "@openzeppelin\\contracts\\utils\\Context.sol:16",
-        "inherit": [],
-        "libraries": [],
-        "methods": [],
-        "linkReferences": [],
-        "errors": [],
-        "layout": {
-          "storage": [],
-          "types": {},
-          "layoutVersion": "1.2",
-          "flat": false,
-          "namespaces": {}
-        },
-        "solcVersion": "0.8.30"
-      },
-      "@openzeppelin/contracts/utils/ReentrancyGuard.sol:ReentrancyGuard": {
-        "src": "@openzeppelin\\contracts\\utils\\ReentrancyGuard.sol:25",
-        "inherit": [],
-        "libraries": [],
-        "methods": [],
-        "linkReferences": [],
-        "errors": [
-          {
-            "kind": "constructor",
-            "contract": "ReentrancyGuard",
-            "src": "@openzeppelin\\contracts\\utils\\ReentrancyGuard.sol:47"
-          }
-        ],
-        "layout": {
-          "storage": [
-            {
-              "label": "_status",
-              "offset": 0,
-              "slot": "0",
-              "type": "t_uint256",
-              "contract": "ReentrancyGuard",
-              "src": "@openzeppelin\\contracts\\utils\\ReentrancyGuard.sol:40"
-            }
-          ],
-          "types": {
-            "t_uint256": {
-              "label": "uint256",
-              "numberOfBytes": "32"
-            }
-          },
-          "layoutVersion": "1.2",
-          "flat": true,
-          "namespaces": {}
-        },
-        "solcVersion": "0.8.30"
-      },
-      "@openzeppelin/contracts/utils/introspection/IERC165.sol:IERC165": {
-        "src": "@openzeppelin\\contracts\\utils\\introspection\\IERC165.sol:15",
-        "inherit": [],
-        "libraries": [],
-        "methods": [
-          "supportsInterface(bytes4)"
-        ],
-        "linkReferences": [],
-        "errors": [],
-        "layout": {
-          "storage": [],
-          "types": {},
-          "layoutVersion": "1.2",
-          "flat": false,
-          "namespaces": {}
-        },
-        "solcVersion": "0.8.30"
-      },
-      "contracts/Presale.sol:Presale": {
-        "src": "contracts\\Presale.sol:11",
-        "version": {
-          "withMetadata": "37009350980dff4781ac2c9d2f6401c5a4aaea240d01c51d22f67c7a252c3fc7",
-          "withoutMetadata": "425e280ea63b811605c9fd6e75885f02bdf276e4c20ad39bd482a2274a1f226c",
-          "linkedWithoutMetadata": "425e280ea63b811605c9fd6e75885f02bdf276e4c20ad39bd482a2274a1f226c"
-        },
-        "inherit": [
-          "@openzeppelin/contracts/utils/ReentrancyGuard.sol:ReentrancyGuard",
-          "@openzeppelin/contracts/access/Ownable.sol:Ownable",
-          "@openzeppelin/contracts/utils/Context.sol:Context"
-        ],
-        "libraries": [
-          "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol:SafeERC20"
-        ],
-        "methods": [
-          "(address,address,address)",
-          "createRound(uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool)",
-          "startRound(uint256)",
-          "endRound(uint256)",
-          "buyTokens(uint256,uint256)",
-          "refund(uint256,address)",
-          "claimRefund(uint256)",
-          "getRefundableAmount(address,uint256)",
-          "updateWhitelist(uint256,address[],bool)",
-          "withdrawFunds(address,uint256)",
-          "withdrawUnsoldTokens(address,uint256)",
-          "rescueStuckETH(address)",
-          "getRoundInfo(uint256)",
-          "getUserPurchaseInfo(address,uint256)",
-          "getContractBalance()",
-          "()"
-        ],
-        "linkReferences": [],
-        "errors": [
-          {
-            "kind": "constructor",
-            "contract": "Presale",
-            "src": "contracts\\Presale.sol:91"
-          },
-          {
-            "kind": "state-variable-immutable",
-            "name": "token",
-            "src": "contracts\\Presale.sol:16"
-          },
-          {
-            "kind": "state-variable-immutable",
-            "name": "saleTokenDecimals",
-            "src": "contracts\\Presale.sol:17"
-          },
-          {
-            "kind": "state-variable-immutable",
-            "name": "saleTokenUnit",
-            "src": "contracts\\Presale.sol:18"
-          },
-          {
-            "kind": "state-variable-immutable",
-            "name": "paymentToken",
-            "src": "contracts\\Presale.sol:19"
-          }
-        ],
-        "layout": {
-          "storage": [
-            {
-              "label": "_owner",
-              "offset": 0,
-              "slot": "0",
-              "type": "t_address",
-              "contract": "Ownable",
-              "src": "@openzeppelin\\contracts\\access\\Ownable.sol:21"
-            },
-            {
-              "label": "_status",
-              "offset": 0,
-              "slot": "1",
-              "type": "t_uint256",
-              "contract": "ReentrancyGuard",
-              "src": "@openzeppelin\\contracts\\utils\\ReentrancyGuard.sol:40"
-            },
-            {
-              "label": "rounds",
-              "offset": 0,
-              "slot": "2",
-              "type": "t_mapping(t_uint256,t_struct(Round)968_storage)",
-              "contract": "Presale",
-              "src": "contracts\\Presale.sol:41"
-            },
-            {
-              "label": "roundsCount",
-              "offset": 0,
-              "slot": "3",
-              "type": "t_uint256",
-              "contract": "Presale",
-              "src": "contracts\\Presale.sol:42"
-            },
-            {
-              "label": "activeRoundsCount",
-              "offset": 0,
-              "slot": "4",
-              "type": "t_uint256",
-              "contract": "Presale",
-              "src": "contracts\\Presale.sol:45"
-            },
-            {
-              "label": "userPurchases",
-              "offset": 0,
-              "slot": "5",
-              "type": "t_mapping(t_address,t_mapping(t_uint256,t_uint256))",
-              "contract": "Presale",
-              "src": "contracts\\Presale.sol:47"
-            },
-            {
-              "label": "userSpent",
-              "offset": 0,
-              "slot": "6",
-              "type": "t_mapping(t_address,t_mapping(t_uint256,t_uint256))",
-              "contract": "Presale",
-              "src": "contracts\\Presale.sol:48"
-            },
-            {
-              "label": "whitelist",
-              "offset": 0,
-              "slot": "7",
-              "type": "t_mapping(t_uint256,t_mapping(t_address,t_bool))",
-              "contract": "Presale",
-              "src": "contracts\\Presale.sol:49"
-            },
-            {
-              "label": "refundableTokens",
-              "offset": 0,
-              "slot": "8",
-              "type": "t_mapping(t_address,t_mapping(t_uint256,t_uint256))",
-              "contract": "Presale",
-              "src": "contracts\\Presale.sol:50"
-            },
-            {
-              "label": "refundableAmount",
-              "offset": 0,
-              "slot": "9",
-              "type": "t_mapping(t_address,t_mapping(t_uint256,t_uint256))",
-              "contract": "Presale",
-              "src": "contracts\\Presale.sol:51"
-            },
-            {
-              "label": "totalReserved",
-              "offset": 0,
-              "slot": "10",
-              "type": "t_uint256",
-              "contract": "Presale",
-              "src": "contracts\\Presale.sol:53"
-            }
-          ],
-          "types": {
-            "t_address": {
-              "label": "address",
-              "numberOfBytes": "20"
-            },
-            "t_bool": {
-              "label": "bool",
-              "numberOfBytes": "1"
-            },
-            "t_enum(RoundType)944": {
-              "label": "enum Presale.RoundType",
-              "members": [
-                "PrivateRound",
-                "Presale",
-                "IDO"
-              ],
-              "numberOfBytes": "1"
-            },
-            "t_mapping(t_address,t_bool)": {
-              "label": "mapping(address => bool)",
-              "numberOfBytes": "32"
-            },
-            "t_mapping(t_address,t_mapping(t_uint256,t_uint256))": {
-              "label": "mapping(address => mapping(uint256 => uint256))",
-              "numberOfBytes": "32"
-            },
-            "t_mapping(t_uint256,t_mapping(t_address,t_bool))": {
-              "label": "mapping(uint256 => mapping(address => bool))",
-              "numberOfBytes": "32"
-            },
-            "t_mapping(t_uint256,t_struct(Round)968_storage)": {
-              "label": "mapping(uint256 => struct Presale.Round)",
-              "numberOfBytes": "32"
-            },
-            "t_mapping(t_uint256,t_uint256)": {
-              "label": "mapping(uint256 => uint256)",
-              "numberOfBytes": "32"
-            },
-            "t_struct(Round)968_storage": {
-              "label": "struct Presale.Round",
-              "members": [
-                {
-                  "label": "roundType",
-                  "type": "t_enum(RoundType)944",
-                  "offset": 0,
-                  "slot": "0"
-                },
-                {
-                  "label": "startTime",
-                  "type": "t_uint256",
-                  "offset": 0,
-                  "slot": "1"
-                },
-                {
-                  "label": "endTime",
-                  "type": "t_uint256",
-                  "offset": 0,
-                  "slot": "2"
-                },
-                {
-                  "label": "price",
-                  "type": "t_uint256",
-                  "offset": 0,
-                  "slot": "3"
-                },
-                {
-                  "label": "totalTokens",
-                  "type": "t_uint256",
-                  "offset": 0,
-                  "slot": "4"
-                },
-                {
-                  "label": "soldTokens",
-                  "type": "t_uint256",
-                  "offset": 0,
-                  "slot": "5"
-                },
-                {
-                  "label": "minPurchase",
-                  "type": "t_uint256",
-                  "offset": 0,
-                  "slot": "6"
-                },
-                {
-                  "label": "maxPurchase",
-                  "type": "t_uint256",
-                  "offset": 0,
-                  "slot": "7"
-                },
-                {
-                  "label": "raisedAmount",
-                  "type": "t_uint256",
-                  "offset": 0,
-                  "slot": "8"
-                },
-                {
-                  "label": "whitelistRequired",
-                  "type": "t_bool",
-                  "offset": 0,
-                  "slot": "9"
-                },
-                {
-                  "label": "active",
-                  "type": "t_bool",
-                  "offset": 1,
-                  "slot": "9"
-                }
-              ],
-              "numberOfBytes": "320"
-            },
-            "t_uint256": {
-              "label": "uint256",
-              "numberOfBytes": "32"
-            }
-          },
-          "layoutVersion": "1.2",
-          "flat": true,
-          "namespaces": {}
-        },
-        "solcVersion": "0.8.30"
-      },
-      "contracts/Staking.sol:Staking": {
-        "src": "contracts\\Staking.sol:10",
-        "version": {
-          "withMetadata": "387cd5bd7c3a5017676be90e729ab50fb8038242d4692407ad294e1f16468a2d",
-          "withoutMetadata": "70fa8131dced1260b17392b55deafced116cb2ca5f2163b69d55a875072ded03",
-          "linkedWithoutMetadata": "70fa8131dced1260b17392b55deafced116cb2ca5f2163b69d55a875072ded03"
-        },
-        "inherit": [
-          "@openzeppelin/contracts/utils/ReentrancyGuard.sol:ReentrancyGuard",
-          "@openzeppelin/contracts/access/Ownable.sol:Ownable",
-          "@openzeppelin/contracts/utils/Context.sol:Context"
-        ],
-        "libraries": [
-          "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol:SafeERC20"
-        ],
-        "methods": [
-          "(address,address,uint256,uint256,uint256)",
-          "stake(uint256)",
-          "unstake(uint256)",
-          "unstakeAll()",
-          "claimRewards()",
-          "depositRewards(uint256)",
-          "withdrawPenalties()",
-          "setRewardRate(uint256)",
-          "setLockPeriod(uint256)",
-          "setEarlyWithdrawPenalty(uint256)",
-          "getUserStake(address)",
-          "getPendingRewards(address)",
-          "rewardPerToken()",
-          "earned(address)"
-        ],
-        "linkReferences": [],
-        "errors": [
-          {
-            "kind": "constructor",
-            "contract": "Staking",
-            "src": "contracts\\Staking.sol:44"
-          },
-          {
-            "kind": "state-variable-immutable",
-            "name": "token",
-            "src": "contracts\\Staking.sol:12"
-          }
-        ],
-        "layout": {
-          "storage": [
-            {
-              "label": "_owner",
-              "offset": 0,
-              "slot": "0",
-              "type": "t_address",
-              "contract": "Ownable",
-              "src": "@openzeppelin\\contracts\\access\\Ownable.sol:21"
-            },
-            {
-              "label": "_status",
-              "offset": 0,
-              "slot": "1",
-              "type": "t_uint256",
-              "contract": "ReentrancyGuard",
-              "src": "@openzeppelin\\contracts\\utils\\ReentrancyGuard.sol:40"
-            },
-            {
-              "label": "stakes",
-              "offset": 0,
-              "slot": "2",
-              "type": "t_mapping(t_address,t_struct(Stake)2443_storage)",
-              "contract": "Staking",
-              "src": "contracts\\Staking.sol:21"
-            },
-            {
-              "label": "rewardRate",
-              "offset": 0,
-              "slot": "3",
-              "type": "t_uint256",
-              "contract": "Staking",
-              "src": "contracts\\Staking.sol:23"
-            },
-            {
-              "label": "lockPeriod",
-              "offset": 0,
-              "slot": "4",
-              "type": "t_uint256",
-              "contract": "Staking",
-              "src": "contracts\\Staking.sol:24"
-            },
-            {
-              "label": "earlyWithdrawPenalty",
-              "offset": 0,
-              "slot": "5",
-              "type": "t_uint256",
-              "contract": "Staking",
-              "src": "contracts\\Staking.sol:25"
-            },
-            {
-              "label": "totalStaked",
-              "offset": 0,
-              "slot": "6",
-              "type": "t_uint256",
-              "contract": "Staking",
-              "src": "contracts\\Staking.sol:26"
-            },
-            {
-              "label": "totalRewardsPaid",
-              "offset": 0,
-              "slot": "7",
-              "type": "t_uint256",
-              "contract": "Staking",
-              "src": "contracts\\Staking.sol:27"
-            },
-            {
-              "label": "accumulatedPenalties",
-              "offset": 0,
-              "slot": "8",
-              "type": "t_uint256",
-              "contract": "Staking",
-              "src": "contracts\\Staking.sol:28"
-            },
-            {
-              "label": "rewardPerTokenStored",
-              "offset": 0,
-              "slot": "9",
-              "type": "t_uint256",
-              "contract": "Staking",
-              "src": "contracts\\Staking.sol:29"
-            },
-            {
-              "label": "lastUpdateTime",
-              "offset": 0,
-              "slot": "10",
-              "type": "t_uint256",
-              "contract": "Staking",
-              "src": "contracts\\Staking.sol:30"
-            },
-            {
-              "label": "userRewardPerTokenPaid",
-              "offset": 0,
-              "slot": "11",
-              "type": "t_mapping(t_address,t_uint256)",
-              "contract": "Staking",
-              "src": "contracts\\Staking.sol:32"
-            }
-          ],
-          "types": {
-            "t_address": {
-              "label": "address",
-              "numberOfBytes": "20"
-            },
-            "t_mapping(t_address,t_struct(Stake)2443_storage)": {
-              "label": "mapping(address => struct Staking.Stake)",
-              "numberOfBytes": "32"
-            },
-            "t_mapping(t_address,t_uint256)": {
-              "label": "mapping(address => uint256)",
-              "numberOfBytes": "32"
-            },
-            "t_struct(Stake)2443_storage": {
-              "label": "struct Staking.Stake",
-              "members": [
-                {
-                  "label": "amount",
-                  "type": "t_uint256",
-                  "offset": 0,
-                  "slot": "0"
-                },
-                {
-                  "label": "lockUntil",
-                  "type": "t_uint256",
-                  "offset": 0,
-                  "slot": "1"
-                },
-                {
-                  "label": "lastUpdateTime",
-                  "type": "t_uint256",
-                  "offset": 0,
-                  "slot": "2"
-                },
-                {
-                  "label": "pendingRewards",
-                  "type": "t_uint256",
-                  "offset": 0,
-                  "slot": "3"
-                }
-              ],
-              "numberOfBytes": "128"
-            },
-            "t_uint256": {
-              "label": "uint256",
-              "numberOfBytes": "32"
-            }
-          },
-          "layoutVersion": "1.2",
-          "flat": true,
-          "namespaces": {}
-        },
-        "solcVersion": "0.8.30"
-      }
-    },
-    {
       "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:OwnableUpgradeable": {
         "src": "@openzeppelin\\contracts-upgradeable\\access\\OwnableUpgradeable.sol:21",
         "inherit": [
@@ -1746,9 +1070,9 @@
         "solcVersion": "0.8.30"
       },
       "contracts/Presale.sol:Presale": {
-        "src": "contracts\\Presale.sol:16",
+        "src": "contracts\\Presale.sol:11",
         "version": {
-          "withMetadata": "2b5251738319f8b5744e39f4be31ef9b8ef28401a2cd054951f52e0916623a30",
+          "withMetadata": "37009350980dff4781ac2c9d2f6401c5a4aaea240d01c51d22f67c7a252c3fc7",
           "withoutMetadata": "425e280ea63b811605c9fd6e75885f02bdf276e4c20ad39bd482a2274a1f226c",
           "linkedWithoutMetadata": "425e280ea63b811605c9fd6e75885f02bdf276e4c20ad39bd482a2274a1f226c"
         },
@@ -1783,27 +1107,27 @@
           {
             "kind": "constructor",
             "contract": "Presale",
-            "src": "contracts\\Presale.sol:105"
+            "src": "contracts\\Presale.sol:91"
           },
           {
             "kind": "state-variable-immutable",
             "name": "token",
-            "src": "contracts\\Presale.sol:23"
+            "src": "contracts\\Presale.sol:16"
           },
           {
             "kind": "state-variable-immutable",
             "name": "saleTokenDecimals",
-            "src": "contracts\\Presale.sol:24"
+            "src": "contracts\\Presale.sol:17"
           },
           {
             "kind": "state-variable-immutable",
             "name": "saleTokenUnit",
-            "src": "contracts\\Presale.sol:27"
+            "src": "contracts\\Presale.sol:18"
           },
           {
             "kind": "state-variable-immutable",
             "name": "paymentToken",
-            "src": "contracts\\Presale.sol:29"
+            "src": "contracts\\Presale.sol:19"
           }
         ],
         "layout": {
@@ -1828,9 +1152,9 @@
               "label": "rounds",
               "offset": 0,
               "slot": "2",
-              "type": "t_mapping(t_uint256,t_struct(Round)3830_storage)",
+              "type": "t_mapping(t_uint256,t_struct(Round)3829_storage)",
               "contract": "Presale",
-              "src": "contracts\\Presale.sol:49"
+              "src": "contracts\\Presale.sol:41"
             },
             {
               "label": "roundsCount",
@@ -1838,7 +1162,7 @@
               "slot": "3",
               "type": "t_uint256",
               "contract": "Presale",
-              "src": "contracts\\Presale.sol:49"
+              "src": "contracts\\Presale.sol:42"
             },
             {
               "label": "activeRoundsCount",
@@ -1846,7 +1170,7 @@
               "slot": "4",
               "type": "t_uint256",
               "contract": "Presale",
-              "src": "contracts\\Presale.sol:53"
+              "src": "contracts\\Presale.sol:45"
             },
             {
               "label": "userPurchases",
@@ -1854,7 +1178,7 @@
               "slot": "5",
               "type": "t_mapping(t_address,t_mapping(t_uint256,t_uint256))",
               "contract": "Presale",
-              "src": "contracts\\Presale.sol:53"
+              "src": "contracts\\Presale.sol:47"
             },
             {
               "label": "userSpent",
@@ -1862,7 +1186,7 @@
               "slot": "6",
               "type": "t_mapping(t_address,t_mapping(t_uint256,t_uint256))",
               "contract": "Presale",
-              "src": "contracts\\Presale.sol:54"
+              "src": "contracts\\Presale.sol:48"
             },
             {
               "label": "whitelist",
@@ -1870,7 +1194,7 @@
               "slot": "7",
               "type": "t_mapping(t_uint256,t_mapping(t_address,t_bool))",
               "contract": "Presale",
-              "src": "contracts\\Presale.sol:55"
+              "src": "contracts\\Presale.sol:49"
             },
             {
               "label": "refundableTokens",
@@ -1878,7 +1202,7 @@
               "slot": "8",
               "type": "t_mapping(t_address,t_mapping(t_uint256,t_uint256))",
               "contract": "Presale",
-              "src": "contracts\\Presale.sol:56"
+              "src": "contracts\\Presale.sol:50"
             },
             {
               "label": "refundableAmount",
@@ -1886,7 +1210,7 @@
               "slot": "9",
               "type": "t_mapping(t_address,t_mapping(t_uint256,t_uint256))",
               "contract": "Presale",
-              "src": "contracts\\Presale.sol:60"
+              "src": "contracts\\Presale.sol:51"
             },
             {
               "label": "totalReserved",
@@ -1894,7 +1218,7 @@
               "slot": "10",
               "type": "t_uint256",
               "contract": "Presale",
-              "src": "contracts\\Presale.sol:61"
+              "src": "contracts\\Presale.sol:53"
             }
           ],
           "types": {
@@ -1906,7 +1230,7 @@
               "label": "bool",
               "numberOfBytes": "1"
             },
-            "t_enum(RoundType)3806": {
+            "t_enum(RoundType)3805": {
               "label": "enum Presale.RoundType",
               "members": [
                 "PrivateRound",
@@ -1927,7 +1251,7 @@
               "label": "mapping(uint256 => mapping(address => bool))",
               "numberOfBytes": "32"
             },
-            "t_mapping(t_uint256,t_struct(Round)3830_storage)": {
+            "t_mapping(t_uint256,t_struct(Round)3829_storage)": {
               "label": "mapping(uint256 => struct Presale.Round)",
               "numberOfBytes": "32"
             },
@@ -1935,12 +1259,12 @@
               "label": "mapping(uint256 => uint256)",
               "numberOfBytes": "32"
             },
-            "t_struct(Round)3830_storage": {
+            "t_struct(Round)3829_storage": {
               "label": "struct Presale.Round",
               "members": [
                 {
                   "label": "roundType",
-                  "type": "t_enum(RoundType)3806",
+                  "type": "t_enum(RoundType)3805",
                   "offset": 0,
                   "slot": "0"
                 },
@@ -2019,11 +1343,11 @@
         "solcVersion": "0.8.30"
       },
       "contracts/Staking.sol:Staking": {
-        "src": "contracts\\Staking.sol:16",
+        "src": "contracts\\Staking.sol:9",
         "version": {
-          "withMetadata": "ee1ce988cbcff521b7113c7b3e0d0dce5f5cbc41a6db0d561cde11c7dcd59e4b",
-          "withoutMetadata": "49eb6fc0fa56b2ab342e409bc15e8ca43c9f882231467470b3d2f1237c1b340e",
-          "linkedWithoutMetadata": "49eb6fc0fa56b2ab342e409bc15e8ca43c9f882231467470b3d2f1237c1b340e"
+          "withMetadata": "2e4fca89630c7c3f166b1d53391f52d5960431dd24dd6210aec4287a97a5cf07",
+          "withoutMetadata": "68f0226f6fe58327269e6ff02f9d1d9451394cbfcda3a835891ab64e2ec24db1",
+          "linkedWithoutMetadata": "68f0226f6fe58327269e6ff02f9d1d9451394cbfcda3a835891ab64e2ec24db1"
         },
         "inherit": [
           "@openzeppelin/contracts/utils/ReentrancyGuard.sol:ReentrancyGuard",
@@ -2041,11 +1365,13 @@
           "claimRewards()",
           "depositRewards(uint256)",
           "withdrawPenalties()",
-          "setRewardRate(uint256)",
+          "scheduleRewardRateUpdate(uint256)",
+          "applyRewardRate()",
           "setLockPeriod(uint256)",
           "setEarlyWithdrawPenalty(uint256)",
           "getUserStake(address)",
           "getPendingRewards(address)",
+          "getRewardBalance()",
           "rewardPerToken()",
           "earned(address)"
         ],
@@ -2054,12 +1380,12 @@
           {
             "kind": "constructor",
             "contract": "Staking",
-            "src": "contracts\\Staking.sol:50"
+            "src": "contracts\\Staking.sol:51"
           },
           {
             "kind": "state-variable-immutable",
             "name": "token",
-            "src": "contracts\\Staking.sol:18"
+            "src": "contracts\\Staking.sol:16"
           }
         ],
         "layout": {
@@ -2084,9 +1410,9 @@
               "label": "stakes",
               "offset": 0,
               "slot": "2",
-              "type": "t_mapping(t_address,t_struct(Stake)5314_storage)",
+              "type": "t_mapping(t_address,t_struct(Stake)5311_storage)",
               "contract": "Staking",
-              "src": "contracts\\Staking.sol:27"
+              "src": "contracts\\Staking.sol:24"
             },
             {
               "label": "rewardRate",
@@ -2094,7 +1420,7 @@
               "slot": "3",
               "type": "t_uint256",
               "contract": "Staking",
-              "src": "contracts\\Staking.sol:29"
+              "src": "contracts\\Staking.sol:26"
             },
             {
               "label": "lockPeriod",
@@ -2102,7 +1428,7 @@
               "slot": "4",
               "type": "t_uint256",
               "contract": "Staking",
-              "src": "contracts\\Staking.sol:30"
+              "src": "contracts\\Staking.sol:27"
             },
             {
               "label": "earlyWithdrawPenalty",
@@ -2110,7 +1436,7 @@
               "slot": "5",
               "type": "t_uint256",
               "contract": "Staking",
-              "src": "contracts\\Staking.sol:31"
+              "src": "contracts\\Staking.sol:28"
             },
             {
               "label": "totalStaked",
@@ -2118,7 +1444,7 @@
               "slot": "6",
               "type": "t_uint256",
               "contract": "Staking",
-              "src": "contracts\\Staking.sol:32"
+              "src": "contracts\\Staking.sol:29"
             },
             {
               "label": "totalRewardsPaid",
@@ -2126,7 +1452,7 @@
               "slot": "7",
               "type": "t_uint256",
               "contract": "Staking",
-              "src": "contracts\\Staking.sol:33"
+              "src": "contracts\\Staking.sol:30"
             },
             {
               "label": "accumulatedPenalties",
@@ -2134,31 +1460,55 @@
               "slot": "8",
               "type": "t_uint256",
               "contract": "Staking",
-              "src": "contracts\\Staking.sol:34"
+              "src": "contracts\\Staking.sol:31"
             },
             {
-              "label": "rewardPerTokenStored",
+              "label": "rewardBalance",
               "offset": 0,
               "slot": "9",
               "type": "t_uint256",
               "contract": "Staking",
-              "src": "contracts\\Staking.sol:35"
+              "src": "contracts\\Staking.sol:32"
             },
             {
-              "label": "lastUpdateTime",
+              "label": "rewardPerTokenStored",
               "offset": 0,
               "slot": "10",
               "type": "t_uint256",
               "contract": "Staking",
-              "src": "contracts\\Staking.sol:36"
+              "src": "contracts\\Staking.sol:33"
+            },
+            {
+              "label": "lastUpdateTime",
+              "offset": 0,
+              "slot": "11",
+              "type": "t_uint256",
+              "contract": "Staking",
+              "src": "contracts\\Staking.sol:34"
             },
             {
               "label": "userRewardPerTokenPaid",
               "offset": 0,
-              "slot": "11",
+              "slot": "12",
               "type": "t_mapping(t_address,t_uint256)",
               "contract": "Staking",
+              "src": "contracts\\Staking.sol:36"
+            },
+            {
+              "label": "pendingRewardRate",
+              "offset": 0,
+              "slot": "13",
+              "type": "t_uint256",
+              "contract": "Staking",
               "src": "contracts\\Staking.sol:38"
+            },
+            {
+              "label": "pendingRewardRateApplicableAt",
+              "offset": 0,
+              "slot": "14",
+              "type": "t_uint256",
+              "contract": "Staking",
+              "src": "contracts\\Staking.sol:39"
             }
           ],
           "types": {
@@ -2166,7 +1516,7 @@
               "label": "address",
               "numberOfBytes": "20"
             },
-            "t_mapping(t_address,t_struct(Stake)5314_storage)": {
+            "t_mapping(t_address,t_struct(Stake)5311_storage)": {
               "label": "mapping(address => struct Staking.Stake)",
               "numberOfBytes": "32"
             },
@@ -2174,7 +1524,7 @@
               "label": "mapping(address => uint256)",
               "numberOfBytes": "32"
             },
-            "t_struct(Stake)5314_storage": {
+            "t_struct(Stake)5311_storage": {
               "label": "struct Staking.Stake",
               "members": [
                 {
@@ -2190,19 +1540,13 @@
                   "slot": "1"
                 },
                 {
-                  "label": "lastUpdateTime",
-                  "type": "t_uint256",
-                  "offset": 0,
-                  "slot": "2"
-                },
-                {
                   "label": "pendingRewards",
                   "type": "t_uint256",
                   "offset": 0,
-                  "slot": "3"
+                  "slot": "2"
                 }
               ],
-              "numberOfBytes": "128"
+              "numberOfBytes": "96"
             },
             "t_uint256": {
               "label": "uint256",
@@ -3013,7 +2357,7 @@
               "label": "vestingSchedules",
               "offset": 0,
               "slot": "2",
-              "type": "t_mapping(t_address,t_array(t_struct(VestingSchedule)7435_storage)dyn_storage)",
+              "type": "t_mapping(t_address,t_array(t_struct(VestingSchedule)7407_storage)dyn_storage)",
               "contract": "Vesting",
               "src": "contracts\\Vesting.sol:31"
             },
@@ -3031,7 +2375,7 @@
               "label": "address",
               "numberOfBytes": "20"
             },
-            "t_array(t_struct(VestingSchedule)7435_storage)dyn_storage": {
+            "t_array(t_struct(VestingSchedule)7407_storage)dyn_storage": {
               "label": "struct Vesting.VestingSchedule[]",
               "numberOfBytes": "32"
             },
@@ -3039,7 +2383,7 @@
               "label": "bool",
               "numberOfBytes": "1"
             },
-            "t_mapping(t_address,t_array(t_struct(VestingSchedule)7435_storage)dyn_storage)": {
+            "t_mapping(t_address,t_array(t_struct(VestingSchedule)7407_storage)dyn_storage)": {
               "label": "mapping(address => struct Vesting.VestingSchedule[])",
               "numberOfBytes": "32"
             },
@@ -3047,7 +2391,7 @@
               "label": "mapping(address => uint256)",
               "numberOfBytes": "32"
             },
-            "t_struct(VestingSchedule)7435_storage": {
+            "t_struct(VestingSchedule)7407_storage": {
               "label": "struct Vesting.VestingSchedule",
               "members": [
                 {
